@@ -1,4 +1,4 @@
-# 基础环境
+# 01 基础环境
 ## Anaconda
 安装完成Anaconda，这里就不再叙述。
 ## 用anacode控制python的版本
@@ -20,10 +20,31 @@
 
 > conda list
 
+验证pytorch环境
 
-## 用命令行查看英伟达显卡的支持 cuda 驱动的支持最高版本 cuda tookit
+> python torchtest.py
 
-按下 win+R 组合键，打开 cmd 命令窗口。输入如下的命令：
+查看自己的cuda版本
+
+> python check_env.py
+
+## 查看数据
+
+> python downloadfashion.py
+
+
+### 用命令行查看英伟达显卡的支持 cuda 驱动的支持最高版本 cuda tookit
+
+在windows按下 win+R 组合键，打开 cmd 命令窗口。输入如下的命令：
 
 > nvidia-smi
 
+# 代码目录
+
+```
+Docs--  文档
+data--  数据集
+ |-- FashionMNIST --衣服YUN数据集
+LeNet-- LeNet模型
+AlexNet-- AlexNet模型
+```
