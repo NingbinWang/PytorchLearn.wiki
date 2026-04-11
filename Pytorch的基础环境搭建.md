@@ -1,4 +1,4 @@
-# 01 基础环境
+# 基础环境搭建
 ## Anaconda
 安装完成Anaconda，这里就不再叙述。
 ## 用anacode控制python的版本
